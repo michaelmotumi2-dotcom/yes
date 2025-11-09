@@ -1,0 +1,122 @@
+{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+
+body {
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  background-color: #ffffff; /* Pure white background */
+  color: #111; /* Darker text for contrast */
+  padding: 40px 20px;
+  line-height: 1.6;
+}
+
+
+h2 {
+  color: #0D3B66; /* Dark blue for headings */
+  margin-bottom: 20px;
+  font-size: 24px;
+  text-align: center;
+}
+
+/* Forms container - optional if you want to style forms specifically */
+form {
+  background-color: #f9f9f9; /* Slightly off-white for form background */
+  padding: 20px;
+  margin-bottom: 30px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #222;
+}
+
+/* Textarea styling */
+textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 14px;
+  resize: vertical;
+  transition: border-color 0.2s;
+}
+
+textarea:focus {
+  border-color: #0D3B66;
+  outline: none;
+}
+
+/* Input fields styling */
+input[type="text"],
+input[type="date"],
+input[type="number"] {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 14px;
+  transition: border-color 0.2s;
+}
+
+input[type="text"]:focus,
+input[type="date"]:focus,
+input[type="number"]:focus {
+  border-color: #0D3B66;
+  outline: none;
+}
+
+
+button {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  background-color: #0D3B66; /* Dark blue */
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 15px;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+button:hover {
+  background-color: #144271; /* Slightly lighter blue on hover */
+  transform: translateY(-2px);
+}
+
+
+a {
+  display: inline-block;
+  margin-top: 20px;
+  text-decoration: none;
+  color: #111; /* Near black for contrast */
+  font-weight: 600;
+}
+
+a:hover {
+  color: #0D3B66; /* Dark blue on hover */
+}
+
+/* Responsive adjustments */
+@media(max-width: 640px) {
+  body {
+    padding: 20px 10px;
+  }
+  form {
+    padding: 15px;
+  }
+}

@@ -1,0 +1,39 @@
+
+<html>
+<head>
+    <title>Upload Questions</title>
+</head>
+<body>
+<link rel="stylesheet" href="styles6.css">
+    <h2>Upload Questions</h2>
+    <form method="POST">
+        <label>Question:</label><br>
+        <textarea name="question" rows="4" cols="50" required></textarea><br><br>
+        <!DOCTYPE html>
+    <title>Schedule Exam</title>
+</head>
+<body>
+    <h2>Schedule Exam</h2>
+    <form method="POST">
+        <label>Exam Name:</label><br>
+        <input type="text" name="exam_name" required><br><br>
+        <label>Date:</label><br>
+        <input type="date" name="date" required><br><br>
+        <button type="submit">Schedule</button>
+    </form>
+    
+    <form>
+    <title>Release Scores</title>
+</head>
+<body>
+    <h2>Release Scores</h2>
+    <form method="POST">
+        <label>Student Name:</label><br>
+        <input type="text" name="student" required><br><br>
+        <label>Score:</label><br>
+        <input type="number" name="score" required><br><br>
+        <button type="submit">Release</button>
+    </form>
+    <a href="{{ url_for('home') }}">Back to Portal</a>
+</body>
+</html>

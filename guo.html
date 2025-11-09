@@ -1,0 +1,304 @@
+<html lang="en">
+<head>
+<title>Student test </title>
+<link rel = "stylesheet" href = "styles4.css">
+<style>
+  body { font-family: Arial, sans-serif; margin: 20px; }
+  .section { display: none; }
+  .active { display: block; }
+  button { margin-top: 10px; }
+  table, th, td { border: 1px solid black; border-collapse: collapse; padding: 5px; }
+</style>
+</head>
+<body>
+
+<h1>MATHEMATICS TEST</h1>
+
+
+<div id="signup-section" class="section active">
+  <h2>Sign Up</h2>
+  <form id="signup-form">
+    <label>Full Names: <input type="text" id="signup-fullname" required></label><br><br>
+    <label>Email: <input type="email" id="signup-email" required></label><br><br>
+    <label>Password: <input type="password" id="signup-password" required></label><br><br>
+    <label>Student Number: <input type="number" id="signup-student" required></label><br><br>
+    <button type="submit">Sign Up</button>
+  </form>
+  <p>Already have an account? <button onclick="showLogin()">Login here</button></p>
+</div>
+
+<div id="login-section" class="section">
+  <h2>Login</h2>
+  <form id="login-form">
+    <label>Student Number: <input type="text" id="login-student" required></label><br><br>
+    <label>Password: <input type="password" id="login-password" required></label><br><br>
+    <button type="submit">Login</button>
+  </form>
+  <p>Don't have an account? <button onclick="showSignup()">Sign Up here</button></p>
+</div>
+
+<div id="student-section" class="section">
+  <h2>Welcome, <span id="student-name"></span></h2>
+  <button onclick="logout()">Logout</button>
+  <div id="quiz-section">
+    <h3>Answer the following questions:</h3>
+    <form id="quiz-form">
+      <!-- Questions go here -->
+      <div>
+        <p>1. Is the number 4 even or odd?</p>
+        <input type="radio" name="q1" value="A" required> A. Odd<br>
+        <input type="radio" name="q1" value="B"> B. Even<br>
+        <input type="radio" name="q1" value="C"> C. Both<br>
+        <input type="radio" name="q1" value="D"> D. None<br><br>
+      </div>
+      <div>
+        <p>2. What is 20 multiplied by 20?</p>
+        <input type="radio" name="q2" value="A" required> A. 40<br>
+        <input type="radio" name="q2" value="B"> B. 200<br>
+        <input type="radio" name="q2" value="C"> C. 400<br>
+        <input type="radio" name="q2" value="D"> D. 20<br><br>
+      </div>
+      <div>
+        <p>3. What is the sum of exterior angles?</p>
+        <input type="radio" name="q3" value="A" required> A. 180<sup>0</sup><br>
+        <input type="radio" name="q3" value="B"> B. 90<sup>0</sup><br>
+        <input type="radio" name="q3" value="C"> C. 360<sup>0</sup><br>
+        <input type="radio" name="q3" value="D"> D. 180 degrees<br><br>
+      </div>
+      <div>
+        <p>4. x + 20 = 5. What is the value of x?</p>
+        <input type="radio" name="q4" value="A" required> A. -15<br>
+        <input type="radio" name="q4" value="B"> B. -25<br>
+        <input type="radio" name="q4" value="C"> C. -20<br>
+        <input type="radio" name="q4" value="D"> D. 0<br><br>
+      </div>
+      <div>
+        <p>5. What is the denary form of binary 101?</p>
+        <input type="radio" name="q5" value="A" required> A. 5<br>
+        <input type="radio" name="q5" value="B"> B. 5<br>
+        <input type="radio" name="q5" value="C"> C. 5<br>
+        <input type="radio" name="q5" value="D"> D. 2.5<br><br>
+      </div>
+      <div>
+        <p>6. 2 + q = 6. What is the value of q?</p>
+        <input type="radio" name="q6" value="A" required> A. 4<br>
+        <input type="radio" name="q6" value="B"> B. 3<br>
+        <input type="radio" name="q6" value="C"> C. 6<br>
+        <input type="radio" name="q6" value="D"> D. 12<br><br>
+      </div>
+      <div>
+        <p>7. After factorizing, what is the answer of x<sup>2</sup> - 16?</p>
+        <input type="radio" name="q7" value="A" required> A. (x + 4)(x + 4)<br>
+        <input type="radio" name="q7" value="B"> B. (x + 8)(x + 8)<br>
+        <input type="radio" name="q7" value="C"> C. (x - 4)(x - 4)<br>
+        <input type="radio" name="q7" value="D"> D. (x + 4)(x - 4)<br><br>
+      </div>
+      <div>
+        <p>8. What is the answer of 25 divided by 50?</p>
+        <input type="radio" name="q8" value="A" required> A. 0.5<br>
+        <input type="radio" name="q8" value="B"> B. 0.5<br>
+        <input type="radio" name="q8" value="C"> C. 0.15<br>
+        <input type="radio" name="q8" value="D"> D. 2<br><br>
+      </div>
+      <div>
+        <p>9. Is 25 a square number, even number, or cube number?</p>
+        <input type="radio" name="q9" value="A" required> A. Cube<br>
+        <input type="radio" name="q9" value="B"> B. Square<br>
+        <input type="radio" name="q9" value="C"> C. Even<br>
+        <input type="radio" name="q9" value="D"> D. All of the above<br><br>
+      </div>
+      <div>
+        <p>10. Is 20 an integer?</p>
+        <input type="radio" name="q10" value="A" required> A. No<br>
+        <input type="radio" name="q10" value="B"> B. Yes<br>
+        <input type="radio" name="q10" value="C"> C. Sometimes<br>
+        <input type="radio" name="q10" value="D"> D. Only when divided by 2<br><br>
+      </div>
+      <button type="submit">Submit Answers</button>
+    </form>
+    <div id="score-section" style="margin-top:20px; display:none;">
+      <h3>Your Score: <span id="score"></span></h3>
+    </div>
+  </div>
+</div>
+
+<div id="admin-section" class="section">
+  <h2>Admin Panel</h2>
+  <button onclick="showStudents()">View Students</button>
+  <div id="students-list"></div>
+  <button onclick="showAnswers()">View Student Answers</button>
+  <div id="answers-section"></div>
+  <button onclick="unregisterStudent()">Unregister Student</button>
+</div>
+
+<script>
+  const users = JSON.parse(localStorage.getItem('users')) || [];
+  let currentUser = null;
+
+  function showSignup() {
+    document.getElementById('signup-section').classList.add('active');
+    document.getElementById('login-section').classList.remove('active');
+    document.getElementById('student-section').classList.remove('active');
+    document.getElementById('admin-section').classList.remove('active');
+  }
+
+  function showLogin() {
+    document.getElementById('signup-section').classList.remove('active');
+    document.getElementById('login-section').classList.add('active');
+    document.getElementById('student-section').classList.remove('active');
+    document.getElementById('admin-section').classList.remove('active');
+  }
+
+  function showStudentPage() {
+    document.getElementById('signup-section').classList.remove('active');
+    document.getElementById('login-section').classList.remove('active');
+    document.getElementById('student-section').classList.add('active');
+    document.getElementById('admin-section').classList.remove('active');
+    document.getElementById('student-name').innerText = currentUser.fullname;
+  }
+
+  function showAdminPage() {
+    document.getElementById('signup-section').classList.remove('active');
+    document.getElementById('login-section').classList.remove('active');
+    document.getElementById('student-section').classList.remove('active');
+    document.getElementById('admin-section').classList.add('active');
+  }
+
+  document.getElementById('signup-form').addEventListener('submit', function(e) {
+    e.preventDefault();
+    const fullname = document.getElementById('signup-fullname').value;
+    const email = document.getElementById('signup-email').value;
+    const password = document.getElementById('signup-password').value;
+    const studentNumber = document.getElementById('signup-student').value;
+    if (users.some(u => u.studentNumber === studentNumber)) {
+      alert('Student number already registered.');
+      return;
+    }
+    const user = { fullname, email, password, studentNumber, answers: {} };
+    users.push(user);
+    localStorage.setItem('users', JSON.stringify(users));
+    alert('Registration successful! You can now login.');
+    showLogin();
+  });
+
+  document.getElementById('login-form').addEventListener('submit', function(e) {
+    e.preventDefault();
+    const studentNumber = document.getElementById('login-student').value;
+    const password = document.getElementById('login-password').value;
+    const user = users.find(u => u.studentNumber === studentNumber && u.password === password);
+    if (user) {
+      currentUser = user;
+      showStudentPage();
+    } else {
+      alert('Invalid student number or password.');
+    }
+  });
+
+  document.getElementById('quiz-form').addEventListener('submit', function(e) {
+    e.preventDefault();
+    // Save answers
+    const answers = {};
+    for (let i = 1; i <= 10; i++) {
+      const q = document.querySelector(`input[name="q${i}"]:checked`);
+      answers[`q${i}`] = q ? q.value : null;
+    }
+    currentUser.answers = answers;
+    // Save to localStorage
+    const index = users.findIndex(u => u.studentNumber === currentUser.studentNumber);
+    if (index !== -1) {
+      users[index] = currentUser;
+      localStorage.setItem('users', JSON.stringify(users));
+    }
+    // Calculate score
+    const correctAnswers = {
+      q1: 'B',
+      q2: 'C',
+      q3: 'C',
+      q4: 'A',
+      q5: 'A',
+      q6: 'A',
+      q7: 'D',
+      q8: 'A',
+      q9: 'B',
+      q10: 'B'
+    };
+    let score = 0;
+    for (let key in correctAnswers) {
+      if (answers[key] === correctAnswers[key]) score++;
+    }
+    document.getElementById('score').innerText = score + ' / 10';
+    document.getElementById('score-section').style.display = 'block';
+  });
+
+  function logout() {
+    currentUser = null;
+    showLogin();
+  }
+
+  // Admin functions
+  function showStudents() {
+    const listDiv = document.getElementById('students-list');
+    listDiv.innerHTML = '';
+    if (users.length === 0) {
+      listDiv.innerText = 'No students registered.';
+      return;
+    }
+    const table = document.createElement('table');
+    const header = document.createElement('tr');
+    header.innerHTML = '<th>Full Name</th><th>Student Number</th><th>Email</th><th>Registered</th>';
+    table.appendChild(header);
+    users.forEach((u, index) => {
+      const row = document.createElement('tr');
+      row.innerHTML = `<td>${u.fullname}</td><td>${u.studentNumber}</td><td>${u.email}</td><td>${u.answers && Object.keys(u.answers).length > 0 ? 'Yes' : 'No'}</td>`;
+      table.appendChild(row);
+    });
+    listDiv.appendChild(table);
+  }
+
+  function showAnswers() {
+    const answersDiv = document.getElementById('answers-section');
+    answersDiv.innerHTML = '';
+    if (users.length === 0) {
+      answersDiv.innerText = 'No students registered.';
+      return;
+    }
+    users.forEach((u, index) => {
+      const container = document.createElement('div');
+      container.style.border = '1px solid black';
+      container.style.margin = '10px 0';
+      container.style.padding = '10px';
+      container.innerHTML = `<h4>${u.fullname} (${u.studentNumber})</h4>`;
+      if (Object.keys(u.answers).length === 0) {
+        container.innerHTML += '<p>No answers submitted.</p>';
+      } else {
+        const table = document.createElement('table');
+        for (let q in u.answers) {
+          table.innerHTML += `<tr><td>${q}</td><td>${u.answers[q]}</td></tr>`;
+        }
+        container.appendChild(table);
+      }
+      answersDiv.appendChild(container);
+    });
+  }
+
+  function unregisterStudent() {
+    const studentNumber = prompt('Enter Student Number to unregister:');
+    const index = users.findIndex(u => u.studentNumber === studentNumber);
+    if (index !== -1) {
+      users.splice(index, 1);
+      localStorage.setItem('users', JSON.stringify(users));
+      alert('Student unregistered.');
+      showStudents();
+    } else {
+      alert('Student not found.');
+    }
+  }
+</script>
+
+</body>
+</html>
+
+
+
+
+
